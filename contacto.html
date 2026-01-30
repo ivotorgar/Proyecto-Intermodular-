@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - MatrixTech Solutions</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <img src="depositphotos_68561517-stock-illustration-logo-of-information-technology.jpg"
+            alt="Logo de MatrixTech Solutions">
+        <nav>
+            <ul>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="proyecto-estrella.html">PROYECTO ESTRELLA</a></li>
+                <li><a href="cronologia.html">CRONOLOGIA</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- FORMULARIO DE CONTACTO FUNCIONAL -->
+    <main>
+        <h2 class="formulario">FORMULARIO DE CONTACTO</h2>
+
+        <!-- Formulario conectado a backend -->
+        <form id="form-contacto" action="https://morning-paper-a0fc.contry-1990.workers.dev" method="POST">
+            <!-- Nombre -->
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required minlength="3" placeholder="Tu nombre completo">
+
+            <br><br>
+
+            <!-- Email -->
+            <label for="email">Correo:</label><br>
+            <input type="email" id="email" name="email" required placeholder="Correo de contacto">
+
+            <br><br>
+
+            <!-- Motivo -->
+            <label for="motivo">Motivo del mensaje:</label><br>
+            <select id="motivo" name="motivo" required>
+                <option value="">--Selecciona un motivo--</option>
+                <option value="informacion">Información</option>
+                <option value="soporte">Soporte técnico</option>
+                <option value="sugerencias">Sugerencias</option>
+                <option value="otro">Otro</option>
+            </select>
+
+            <br><br>
+
+            <!-- Mensaje -->
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" required minlength="10"
+                placeholder="Escribe tu mensaje aquí..."></textarea>
+
+            <br><br>
+
+            <!-- Privacidad -->
+            <label>
+                <input type="checkbox" name="privacidad" required>
+                Acepto la política de privacidad
+            </label>
+
+            <br><br>
+
+            <!-- BOTÓN ENVIAR -->
+            <button type="submit" class="btn-enviar">Enviar 📤</button>
+        </form>
+    </main>
+</body>
+
+</html>
