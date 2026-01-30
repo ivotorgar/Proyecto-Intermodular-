@@ -1,10 +1,4 @@
 🌐 MatrixTech Solutions – Web Corporativa
-📌 Descripción del proyecto
-
-Este proyecto consiste en el desarrollo de una web corporativa ficticia para la empresa tecnológica MatrixTech Solutions, creada como parte de una práctica académica.
-La web presenta la identidad de la empresa, su proyecto principal, una cronología de trabajo y un formulario de contacto funcional conectado a un backend real.
-
-El objetivo principal ha sido combinar diseño moderno, usabilidad y funcionalidad real, aplicando buenas prácticas de HTML5 y CSS3.
 
 🎨 Decisiones de diseño
 
